@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background-color: #0a184c;
+  color: #ffffff;
+  margin: 0;
+}
+
+form {
+  background-color: #192c86;
+  border-radius: 12px;
+}
